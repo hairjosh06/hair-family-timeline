@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A family photo and memory archive.">
+  <title>Angel &amp; Joel Hair Family Timeline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Family timeline home">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span>Family Album</span>
+    </a>
+    <a class="header-link" href="#family">Meet the family <span aria-hidden="true">↓</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A living family archive</p>
+        <h1>Angel &amp; Joel<br><em>Hair Family Timeline</em></h1>
+        <p class="hero-intro">Photographs, stories, and little moments gathered across generations.</p>
+        <a class="button button-dark" href="#family">Explore the family <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative arrangement of family album photo frames">
+        <div class="tape"></div>
+        <div class="hero-photo hero-photo-back"><span>memories<br>kept close</span></div>
+        <div class="hero-photo hero-photo-front"><img src="assets/photos/Family Album.jpg" alt="Family Album cover photo"></div>
+        <span class="hero-note">since the beginning</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <span class="intro-flower" aria-hidden="true">✳</span>
+      <p>Every picture holds a piece of the story.<br><span>Choose a person to wander through their years.</span></p>
+    </section>
+
+    <section id="family" class="family-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">The people behind the pictures</p><h2>Our family</h2></div>
+        <span id="family-count" class="count-pill"></span>
+      </div>
+      <div id="people-grid" class="people-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="closing-note">
+      <span aria-hidden="true">❧</span>
+      <p>Made with love, so these memories can keep finding their way home.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Angel &amp; Joel Hair Family Timeline</span><span>A family album in progress</span></footer>
+  <script src="family-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

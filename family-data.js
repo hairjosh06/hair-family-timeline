@@ -1,0 +1,132 @@
+/*
+  BEGINNER EDITING GUIDE
+  - Category covers are JPGs stored in assets/photos/. Their paths are set in the portrait fields below.
+  - Add timeline photos to assets/photos/ and add one memory line below.
+  - For a photo: type:"photo", src:"assets/photos/your-file.jpg".
+  - For a YouTube clip: type:"video", youtubeId:"VIDEO_ID" (copy the part after v= in its URL).
+  - Use a four-digit year. Keep quotation marks around words and commas between fields.
+  - Sample timeline pictures have been removed. Add your own memories in the memories list.
+*/
+window.FAMILY = {
+  people: [
+    { id: "joel-hair", name: "Joel David Hair", portrait: "assets/photos/Joel David Hair.jpg", bio: "Add a short biography here: where Joel grew up, what he cared about, and a detail your family remembers." },
+    { id: "angela-rebecca-ulrich-hair", name: "Angela Rebecca Ulrich Hair", portrait: "assets/photos/Angel Rebecca Ulrich Hair.jpg", bio: "Add a short biography here: where Angela grew up, what she cared about, and a detail your family remembers." },
+    { id: "rachel-kaylee-hair-messer", name: "Rachel Kaylee Hair Messer", portrait: "assets/photos/Rachel Kaylee Hair Messer.jpg", bio: "Add a short biography here: a favorite memory, a place Rachel lived, or something she passed on to the family." },
+    { id: "lindsey-rebecca-hair-anderson", name: "Lindsey Rebecca Hair Anderson", portrait: "assets/photos/Lindsey Rebecca Hair Anderson.jpg", bio: "Add a short biography here: a favorite memory, a place Lindsey lived, or something she passed on to the family." },
+    { id: "joshua-david-hair", name: "Joshua David Hair", portrait: "assets/photos/Joshua David Hair.jpg", bio: "Add a short biography here: a favorite memory, a place Joshua lived, or something he passed on to the family." },
+    { id: "alexa-mary-hair", name: "Alexa Mary Hair", portrait: "assets/photos/Alexa Mary Hair.jpg", bio: "Add a short biography here: a favorite memory, a place Alexa lived, or something she passed on to the family." }
+  ],
+  collections: [
+    { id: "family-group-pictures", name: "Family Group Pictures", portrait: "assets/photos/Family Group Pictures.jpg", bio: "A shared album for family portraits, reunions, celebrations, and other moments with everyone together." }
+  ],
+  memories: [
+    
+     { person: "joel-hair", year: 2017, type: "photo", src: "assets/photos/Joel-2017-buisinesspic.jpg", caption: "Joel's business picture, 2017." }, { person: "joel-hair", year: 2025, type: "photo", src: "assets/photos/Joel-2025-puisnesspic.jpg", caption: "Joel's business picture, 2025." },
+    
+    
+    
+     { person: "rachel-kaylee-hair-messer", year: 2017, type: "photo", src: "assets/photos/Rachel-2017.jpg", caption: "Rachel, 2017." },
+     { person: "lindsey-rebecca-hair-anderson", year: 2003, type: "photo", src: "assets/photos/Lindsey-2003.jpg", caption: "Lindsey, 2003." },
+     { person: "lindsey-rebecca-hair-anderson", year: 2007, type: "photo", src: "assets/photos/Lindsey-2007.jpg", caption: "Lindsey, 2007." }, { person: "lindsey-rebecca-hair-anderson", year: 2017, type: "photo", src: "assets/photos/Lindsey-2017.jpg", caption: "Lindsey, 2017." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2016, type: "photo", src: "assets/photos/Lindsey-2016-HighschoolDance.jpg", caption: "Lindsey at a high school dance, 2016." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2003, type: "photo", src: "assets/photos/Lindsey-2003-(1).jpg", caption: "Lindsey, 2003." }, { person: "lindsey-rebecca-hair-anderson", year: 2016, type: "photo", src: "assets/photos/Lindsey-2016.jpg", caption: "Lindsey, 2016." },
+   { person: "joshua-david-hair", year: 2011, type: "photo", src: "assets/photos/Josh-2011-baptism.jpg", caption: "Josh before his baptism, 2011." }, { person: "joshua-david-hair", year: 2003, type: "photo", src: "assets/photos/Josh-2003-babypic.jpg", caption: "Josh as a baby, 2003." },{ person: "joshua-david-hair", year: 2017, type: "photo", src: "assets/photos/Josh-2017.jpg", caption: "Josh, 2017." },
+    
+     { person: "alexa-mary-hair", year: 2017, type: "photo", src: "assets/photos/Lexi-2017.jpg", caption: "Lexi, 2017." },
+    
+    
+    { person: "family-group-pictures", year: 2013, type: "photo", src: "assets/photos/familypicture-2013-hawaii.jpg", caption: "Family picture in Hawaii, 2013." }, { person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/familypicture-2017.jpg", caption: "Family picture, 2017." }, { person: "family-group-pictures", year: 2016, type: "photo", src: "assets/photos/familypicture-2016-Paris.jpg", caption: "Family picture in Paris, 2016." }, { person: "rachel-kaylee-hair-messer", year: 2003, type: "photo", src: "assets/photos/Rachel-2003-Rachel and Poppy.jpg", caption: "Rachel and Poppy, 2003." }, { person: "lindsey-rebecca-hair-anderson", year: 2004, type: "photo", src: "assets/photos/Lindsey-2004-Lindsey and Poppy.jpg", caption: "Lindsey and Poppy, 2004." },
+{ person: "alexa-mary-hair", year: 2006, type: "photo", src: "assets/photos/Lexi-2006-Maimee, Lexi, and Angel.jpg", caption: "Maimee, Lexi, and Angel, 2006." },
+{ person: "rachel-kaylee-hair-messer", year: 2006, type: "photo", src: "assets/photos/Rachel-2006-Baptism with Maimee and Poppy.jpg", caption: "Rachel at her baptism with Maimee and Poppy, 2006." },
+{ person: "alexa-mary-hair", year: 2007, type: "photo", src: "assets/photos/Lexi-2007-Maimee and Lexi.jpg", caption: "Maimee and Lexi, 2007." },
+{ person: "family-group-pictures", year: 2008, type: "photo", src: "assets/photos/familypicture-2008-Kids with Poppy Manti Temple.jpg", caption: "The kids with Poppy at the Manti Temple, 2008." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2008, type: "photo", src: "assets/photos/Lindsey-2008-Lindsey and Poppy, Lake Powell.jpg", caption: "Lindsey and Poppy at Lake Powell, 2008." },
+{ person: "angela-rebecca-ulrich-hair", year: 2007, type: "photo", src: "assets/photos/Angel-2007-Angel, Poppy, April.jpg", caption: "Angel, Poppy, and April, 2007." },
+{ person: "angela-rebecca-ulrich-hair", year: 2007, type: "photo", src: "assets/photos/Angel-2007-Vacation with Poppy and Joel.jpg", caption: "Angel on vacation with Poppy and Joel, 2007." },
+{ person: "alexa-mary-hair", year: 2011, type: "photo", src: "assets/photos/Lexi-2011-Poppy and Lexi.jpg", caption: "Poppy and Lexi, 2011." },
+{ person: "joshua-david-hair", year: 2011, type: "photo", src: "assets/photos/Josh-2011-Maimee and Pops at baptism.jpg", caption: "Maimee and Pops at Josh's baptism, 2011." },
+{ person: "joshua-david-hair", year: 2014, type: "photo", src: "assets/photos/Josh-2014-Scouting event.jpg", caption: "Josh at a scouting event, 2014." },
+{ person: "alexa-mary-hair", year: 2023, type: "photo", src: "assets/photos/Lexi-2023-High School Dance.jpeg", caption: "Lexi at a high school dance, 2023." },
+{ person: "alexa-mary-hair", year: 2012, type: "photo", src: "assets/photos/Lexi-2012-Tubing With Poppy in Lake Powell.jpg", caption: "Tubing with Poppy at Lake Powell, 2012." },
+{ person: "joel-hair", year: 2012, type: "photo", src: "assets/photos/Joel-2012-Christmas Party with Poppy.jpg", caption: "Joel at a Christmas party with Poppy, 2012." },
+{ person: "rachel-kaylee-hair-messer", year: 2003, type: "photo", src: "assets/photos/Rachel-2003-Graduation.jpg", caption: "Rachel's graduation, 2003." },
+{ person: "family-group-pictures", year: 2015, type: "photo", src: "assets/photos/familypicture-2015.jpg", caption: "Family picture, 2015." }, { person: "joshua-david-hair", year: 2016, type: "photo", src: "assets/photos/Josh-2016.jpg", caption: "Josh and Carson at Grandpa Hair's funeral." }, { person: "alexa-mary-hair", year: 2016, type: "photo", src: "assets/photos/Lexi-2016-Funeral.jpg", caption: "Lexi and Ethan at Grandpa Hair's funeral." },
+{ person: "rachel-kaylee-hair-messer", year: 2017, type: "photo", src: "assets/photos/Rachel-2017(August).jpg", caption: "Rachel in Hawaii." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2017, type: "photo", src: "assets/photos/Lindsey-2017-Highschool dance.jpg", caption: "Joel and Lindsey." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/familypic-2017 temple.jpg", caption: "Family at the temple, 2017." },
+{ person: "family-group-pictures", year: 2016, type: "photo", src: "assets/photos/familypic-2016 (november).jpg", caption: "Family picture, November 2016." },
+{ person: "angela-rebecca-ulrich-hair", year: 2010, type: "photo", src: "assets/photos/Angel and Josh - 2010.jpg", caption: "Angel and Josh, 2010." },
+{ person: "joshua-david-hair", year: 2010, type: "photo", src: "assets/photos/Angel and Josh - 2010.jpg", caption: "Angel and Josh, 2010." },
+{ person: "joel-hair", year: 2026, type: "photo", src: "assets/photos/Joel-2026  with grandkids.jpg", caption: "Joel with Anders and Remi." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/familypic-2017-april.jpg", caption: "Family at Disneyland, April 2017." },
+{ person: "angela-rebecca-ulrich-hair", year: 2017, type: "photo", src: "assets/photos/Angel and Rachel - 2017 (September).jpg", caption: "Angel and Rachel at the temple." },
+{ person: "rachel-kaylee-hair-messer", year: 2017, type: "photo", src: "assets/photos/Angel and Rachel - 2017 (September).jpg", caption: "Angel and Rachel at the temple." },
+{ person: "joshua-david-hair", year: 2018, type: "photo", src: "assets/photos/Josh-2018 fsy.jpg", caption: "Josh and Brandon at EFY." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/fampic-2017-Moab.jpg", caption: "River rafting in Moab." },
+{ person: "joshua-david-hair", year: 2017, type: "photo", src: "assets/photos/Josh-2017-May.jpg", caption: "Josh at his band concert, May 2017." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/Lindsey-Lexi-Josh-2017-April.jpg", caption: "Lindsey, Lexi, and Josh at Disneyland." },
+{ person: "alexa-mary-hair", year: 2014, type: "photo", src: "assets/photos/Lexi-2014-Hawaii.jpg", caption: "Lexi in Hawaii, 2014." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2017, type: "photo", src: "assets/photos/Lindsey-2017-August.jpg", caption: "Lindsey, August 2017." },
+{ person: "alexa-mary-hair", year: 2017, type: "photo", src: "assets/photos/Lexi-2017-Firstdayofschool.jpg", caption: "Lexi's first day of school, 2017." },
+{ person: "joshua-david-hair", year: 2022, type: "photo", src: "assets/photos/Josh-2022-Korean Missionary.jpg", caption: "Josh on his mission in Korea." },
+{ person: "rachel-kaylee-hair-messer", year: 2017, type: "photo", src: "assets/photos/Rachel-2017-temple.jpg", caption: "Grandma Hair, Rachel, Nana, Maimee, and Angel at the temple." },
+{ person: "joel-hair", year: 1995, type: "photo", src: "assets/photos/Angel and Joel-1995.jpg", caption: "Angel and Joel, 1995." },
+{ person: "angela-rebecca-ulrich-hair", year: 1995, type: "photo", src: "assets/photos/Angel and Joel-1995.jpg", caption: "Angel and Joel, 1995." },
+{ person: "angela-rebecca-ulrich-hair", year: 1991, type: "photo", src: "assets/photos/Angel-1991-SeniorSchoolDance.jpg", caption: "Angel at a senior school dance, 1991." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/familypic-2017-navy.jpg", caption: "Family picture, 2017." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2017, type: "photo", src: "assets/photos/Lindsey-2017-FirstDayOfSchool.jpg", caption: "Lindsey's first day of school, 2017." },
+{ person: "joshua-david-hair", year: 2017, type: "photo", src: "assets/photos/Josh-2017-FirstDayOfSchool.jpg", caption: "Josh's first day of school, 2017." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2016, type: "photo", src: "assets/photos/Lindsey and Josh -2016.jpg", caption: "Lindsey and Josh, 2016." },
+{ person: "joshua-david-hair", year: 2016, type: "photo", src: "assets/photos/Lindsey and Josh -2016.jpg", caption: "Lindsey and Josh, 2016." },
+{ person: "joshua-david-hair", year: 2016, type: "photo", src: "assets/photos/Josh-2016-Josh and Nana.jpg", caption: "Josh and Nana, 2016." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2017, type: "photo", src: "assets/photos/Lindsey-2017-August (2).jpg", caption: "Lindsey, August 2017." },
+{ person: "rachel-kaylee-hair-messer", year: 2010, type: "photo", src: "assets/photos/Rachel-Josh-Lindsey-2010-Dance.jpg", caption: "Rachel, Josh, and Lindsey at a dance, 2010." },
+{ person: "joshua-david-hair", year: 2010, type: "photo", src: "assets/photos/Rachel-Josh-Lindsey-2010-Dance.jpg", caption: "Rachel, Josh, and Lindsey at a dance, 2010." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2010, type: "photo", src: "assets/photos/Rachel-Josh-Lindsey-2010-Dance.jpg", caption: "Rachel, Josh, and Lindsey at a dance, 2010." },
+{ person: "joshua-david-hair", year: 2016, type: "photo", src: "assets/photos/Josh-2016-March.jpg", caption: "Josh after he broke his cheekbone, March 2016." },
+{ person: "rachel-kaylee-hair-messer", year: 2010, type: "photo", src: "assets/photos/Rachel and Lindsey - 2010 - Dance.jpg", caption: "Rachel and Lindsey at a dance, 2010." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2010, type: "photo", src: "assets/photos/Rachel and Lindsey - 2010 - Dance.jpg", caption: "Rachel and Lindsey at a dance, 2010." },
+{ person: "family-group-pictures", year: 2019, type: "photo", src: "assets/photos/familypic-2019-musical.jpg", caption: "Family at The Phantom of the Opera musical in Idaho, 2019." },
+{ person: "joel-hair", year: 2017, type: "photo", src: "assets/photos/Joel-2017-Race.jpg", caption: "Joel finishing a race, 2017." },
+{ person: "alexa-mary-hair", year: 2026, type: "photo", src: "assets/photos/Lexi-2026.jpg", caption: "Lexi and Remi, 2026." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2016, type: "photo", src: "assets/photos/Lindsey and Rachel - 2016.jpg", caption: "Lindsey and Rachel at a high school dance, 2016." },
+{ person: "rachel-kaylee-hair-messer", year: 2016, type: "photo", src: "assets/photos/Lindsey and Rachel - 2016.jpg", caption: "Lindsey and Rachel at a high school dance, 2016." },
+{ person: "family-group-pictures", year: 2016, type: "photo", src: "assets/photos/familypic-2016 -grave.jpg", caption: "The kids at Grandpa Hair's gravesite, 2016." },
+{ person: "family-group-pictures", year: 2017, type: "photo", src: "assets/photos/familypic-2017-Poppy.jpg", caption: "The family welcoming Poppy and Maimee home from their mission in England, 2017." },
+{ person: "family-group-pictures", year: 2026, type: "photo", src: "assets/photos/familypic-2026-wedding.jpg", caption: "The family together for Anson's wedding, 2026." },
+{ person: "joshua-david-hair", year: 2026, type: "photo", src: "assets/photos/Josh-2026.jpg", caption: "Josh winning an award, 2026." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2016, type: "photo", src: "assets/photos/Lindsey-2016-birthday.jpg", caption: "Lindsey turns 16." }, { person: "angela-rebecca-ulrich-hair", year: 2003, type: "photo", src: "assets/photos/Angel and Josh 2003.jpg", caption: "Angel and Josh, 2003." },
+{ person: "joshua-david-hair", year: 2003, type: "photo", src: "assets/photos/Angel and Josh 2003.jpg", caption: "Angel and Josh, 2003." },
+{ person: "angela-rebecca-ulrich-hair", year: 2004, type: "photo", src: "assets/photos/Angel and Josh 2004.jpg", caption: "Angel and Josh, 2004." },
+{ person: "joshua-david-hair", year: 2004, type: "photo", src: "assets/photos/Angel and Josh 2004.jpg", caption: "Angel and Josh, 2004." },
+{ person: "family-group-pictures", year: 2004, type: "photo", src: "assets/photos/Hair family with Santa 2004.jpg", caption: "The Hair family with Santa, 2004." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2005, type: "photo", src: "assets/photos/Lindsey on Easter 2005.jpg", caption: "Lindsey on Easter, 2005." },
+{ person: "joshua-david-hair", year: 2006, type: "photo", src: "assets/photos/Josh and cousin Maddie 2006.jpg", caption: "Josh and his cousin Maddie, 2006." },
+{ person: "family-group-pictures", year: 2008, type: "photo", src: "assets/photos/Lindsey Josh and Lexi Christmas 2008.jpg", caption: "Lindsey, Josh, and Lexi at Christmas, 2008." },
+{ person: "joshua-david-hair", year: 2008, type: "photo", src: "assets/photos/Josh at Preschool Graduation 2008.jpg", caption: "Josh at preschool graduation, 2008." },
+{ person: "family-group-pictures", year: 2008, type: "photo", src: "assets/photos/Family Halloween 2008.jpg", caption: "Family Halloween, 2008." },
+{ person: "joshua-david-hair", year: 2009, type: "photo", src: "assets/photos/Josh and Nanna 2009.jpg", caption: "Josh and Nanna, 2009." },
+{ person: "joel-hair", year: 2002, type: "photo", src: "assets/photos/Joel and Angel aug 2002.jpg", caption: "Joel and Angel, August 2002." },
+{ person: "angela-rebecca-ulrich-hair", year: 2002, type: "photo", src: "assets/photos/Joel and Angel aug 2002.jpg", caption: "Joel and Angel, August 2002." },
+{ person: "rachel-kaylee-hair-messer", year: 2002, type: "photo", src: "assets/photos/Rachel Aug 2002.jpg", caption: "Rachel, August 2002." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2002, type: "photo", src: "assets/photos/Lindsey Aug 2002.jpg", caption: "Lindsey, August 2002." },
+{ person: "rachel-kaylee-hair-messer", year: 1999, type: "photo", src: "assets/photos/Rachel 1999.jpg", caption: "Rachel, 1999." },
+{ person: "angela-rebecca-ulrich-hair", year: 1992, type: "photo", src: "assets/photos/Angel 1992.jpg", caption: "Angel, 1992." },
+{ person: "alexa-mary-hair", year: 2006, type: "photo", src: "assets/photos/Lexi after heart surgery 2006.jpg", caption: "Lexi after heart surgery, 2006." },
+{ person: "rachel-kaylee-hair-messer", year: 2006, type: "photo", src: "assets/photos/Rachel 2006.jpg", caption: "Rachel, 2006." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2006, type: "photo", src: "assets/photos/Lindsey and Lexi 2006.jpg", caption: "Lindsey and Lexi, 2006." },
+{ person: "alexa-mary-hair", year: 2006, type: "photo", src: "assets/photos/Lindsey and Lexi 2006.jpg", caption: "Lindsey and Lexi, 2006." },
+{ person: "joshua-david-hair", year: 2006, type: "photo", src: "assets/photos/Josh and Carson 2006.jpg", caption: "Josh and Carson, 2006." },
+{ person: "joel-hair", year: 2006, type: "photo", src: "assets/photos/Joel and Lexi 2006.jpg", caption: "Joel and Lexi, 2006." },
+{ person: "alexa-mary-hair", year: 2006, type: "photo", src: "assets/photos/Joel and Lexi 2006.jpg", caption: "Joel and Lexi, 2006." },
+{ person: "angela-rebecca-ulrich-hair", year: 1997, type: "photo", src: "assets/photos/Angel 1997.jpg", caption: "Angel, 1997." },
+{ person: "joel-hair", year: 1997, type: "photo", src: "assets/photos/Joel 1997.jpg", caption: "Joel, 1997." },
+{ person: "angela-rebecca-ulrich-hair", year: 1997, type: "photo", src: "assets/photos/Angel and Briggeta 1997.jpg", caption: "Angel and Briggeta, 1997." },
+{ person: "rachel-kaylee-hair-messer", year: 2000, type: "photo", src: "assets/photos/Rachel 2000.jpg", caption: "Rachel, 2000." },
+{ person: "lindsey-rebecca-hair-anderson", year: 2000, type: "photo", src: "assets/photos/Lindsey 2000.jpg", caption: "Lindsey, 2000." },
+{ person: "angela-rebecca-ulrich-hair", year: 1996, type: "photo", src: "assets/photos/Angel 1996.jpg", caption: "Angel, 1996." },
+{ person: "joel-hair", year: 1997, type: "photo", src: "assets/photos/Joel and Angel at Graduation 1997.jpg", caption: "Joel and Angel at graduation, 1997." },
+{ person: "angela-rebecca-ulrich-hair", year: 1997, type: "photo", src: "assets/photos/Joel and Angel at Graduation 1997.jpg", caption: "Joel and Angel at graduation, 1997." },
+  ]
+};
+
